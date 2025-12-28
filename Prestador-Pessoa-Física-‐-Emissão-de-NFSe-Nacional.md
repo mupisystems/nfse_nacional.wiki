@@ -671,9 +671,7 @@ assert len(cpf) == 11, f"CPF deve ter 11 dígitos, encontrado {len(cpf)}"
 
 ## Recursos Adicionais
 
-- [Guia Principal do SDK](README.md)
-- [Wiki Completa](WIKI.md)
-- [Exemplo Básico](examples/exemplo_basico.py)
+- [Exemplos](https://github.com/mupisystems/nfse_nacional/tree/main/examples)
 - [Códigos IBGE](https://www.ibge.gov.br/explica/codigos-dos-municipios.php)
 - [Códigos de Tributação](https://www.gov.br/nfse/pt-br/mei-e-demais-empresas/codigos-de-tributacao-nacional-nbs)
 
