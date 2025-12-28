@@ -50,11 +50,11 @@ DPS{cod_municipio}{tipo_inscricao}{cpf_cnpj}{serie_dps}{numero_dps}
 
 Para CPF:
 - `tipo_inscricao` = `1`
-- `cpf_cnpj` = CPF com 11 dígitos (sem formatação)
+- `cpf_cnpj` = CPF com 11 dígitos (sem formatação). Complete com três zeros à esquerda para totalizar 14 dígitos.
 
 **Exemplo:**
 ```
-DPS3550308111234567890100001100000000000001
+DPS3550308100011234567890100001100000000000001
      ^^^^^^^^ ^ ^^^^^^^^^^^ ^^^^^ ^^^^^^^^^^^^
      município| CPF         série  número
              1 (CPF)
