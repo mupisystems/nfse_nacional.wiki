@@ -609,7 +609,6 @@ except Exception as e:
 - 📖 **Documentação**: Consulte o [README.md](README.md)
 - 🐛 **Bugs**: Reporte em [Issues](https://github.com/mupisystems/nfse_nacional/issues)
 - 💡 **Sugestões**: Abra uma [Issue](https://github.com/mupisystems/nfse_nacional/issues) com a tag `enhancement`
-- 📧 **Contato**: [Seu email ou link de contato]
 
 ---
 
